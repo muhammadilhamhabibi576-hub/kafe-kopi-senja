@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Senja — Premium Café & Specialty Coffee</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Experience premium specialty coffee, gourmet pastries, and a cozy atmosphere at Kopi Senja. Book a table or visit us to enjoy stories in every sunset.">
+    <meta name="keywords" content="Kopi Senja, Café Jakarta, Specialty Coffee, Coffee Shop, UMKM Café, Cafe Indonesia, Coffee and Sunset, Work from Cafe">
+    <meta name="author" content="Kopi Senja">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Kopi Senja — Premium Café & Specialty Coffee">
+    <meta property="og:description" content="Experience premium specialty coffee, gourmet pastries, and a cozy atmosphere at Kopi Senja. Enjoy stories in every sunset.">
+    <meta property="og:image" content="assets/hero-bg.png">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         NAVIGATION BAR
+         ========================================== -->
+    <header class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="logo" id="nav-logo">
+                <!-- Inline SVG Coffee Cup Icon -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+                    <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z"></path>
+                    <line x1="6" y1="2" x2="6" y2="4"></line>
+                    <line x1="10" y1="2" x2="10" y2="4"></line>
+                    <line x1="14" y1="2" x2="14" y2="4"></line>
+                </svg>
+                Kopi<span>Senja</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="hamburger" id="hamburger-menu" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==========================================
+             HERO SECTION
+             ========================================== -->
+        <section class="hero" id="home">
+            <div class="hero-content reveal reveal-slide-up">
+                <span class="hero-tagline">Specialty Coffee & Cozy Space</span>
+                <h1>Enjoy a Cup of Stories<br>in Every Sunset</h1>
+                <p class="hero-desc">Nestled in the heart of the city, Kopi Senja brings you hand-roasted coffee beans and premium delicacies crafted to accompany your productive days and warm gatherings.</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn btn-primary">View Menu</a>
+                    <a href="#contact" class="btn btn-secondary">Book a Table</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             ABOUT US SECTION
+             ========================================== -->
+        <section class="about section-padding" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-img-wrapper reveal reveal-slide-left">
+                        <img src="assets/about-interior.png" alt="Barista brewing specialty coffee at Kopi Senja" class="about-img" id="about-img">
+                    </div>
+                    <div class="about-info reveal reveal-slide-right">
+                        <div class="section-header" style="text-align: left; margin-bottom: 2rem;">
+                            <h2>Our Story</h2>
+                        </div>
+                        <h3>Where Sunset Meets Craftsmanship</h3>
+                        <p class="about-history">Founded in 2021, Kopi Senja started with a simple vision: to create a warm sanctuary where people can pause, connect, and enjoy high-grade Indonesian specialty coffee during the golden hour of sunset.</p>
+                        <p class="about-mission">"Our mission is to bridge local coffee farmers with urban coffee enthusiasts, roasting each bean with passion to serve comfort in every single cup."</p>
+                        
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-number" id="stat-customers" data-target="5000">0</div>
+                                <div class="stat-label">Customers Served</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number" id="stat-items" data-target="50">0</div>
+                                <div class="stat-label">Menu Items</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number" id="stat-years" data-target="5">0</div>
+                                <div class="stat-label">Years of Craft</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             CAFE MENU SECTION
+             ========================================== -->
+        <section class="menu section-padding" id="menu">
+            <div class="container">
+                <div class="section-header reveal reveal-slide-up">
+                    <h2>Our Signature Menu</h2>
+                    <p>Handcrafted beverages and gourmet food freshly prepared to elevate your senses.</p>
+                </div>
+                
+                <div class="menu-tabs reveal reveal-slide-up">
+                    <button class="tab-btn active" id="tab-drinks" data-tab="drinks-menu">Signature Drinks</button>
+                    <button class="tab-btn" id="tab-food" data-tab="food-menu">Gourmet Food</button>
+                </div>
+                
+                <div class="menu-container">
+                    <!-- Drinks Grid -->
+                    <div class="menu-grid active" id="drinks-menu">
+                        <!-- Espresso -->
+                        <div class="menu-card reveal reveal-scale-up">
+                            <img src="assets/gallery-3.png" alt="Espresso" class="menu-card-img">
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title">Espresso</h4>
+                                    <span class="menu-card-price">Rp18,000</span>
+                                </div>
+                                <p class="menu-card-desc">Pure, bold, and intense double-shot extract of our specialty house blend.</p>
+                                <div class="menu-card-footer">
+                                    <div class="menu-rating">⭐⭐⭐⭐⭐</div>
+                                    <button class="order-btn-sm" title="Order Espresso" onclick="quickOrder('Espresso')">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Cappuccino -->
+                        <div class="menu-card reveal reveal-scale-up delay-100">
+                            <img src="assets/gallery-1.png" alt="Cappuccino" class="menu-card-img">
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title">Cappuccino</h4>
+                                    <span class="menu-card-price">Rp25,000</span>
+                                </div>
+                                <p class="menu-card-desc">Rich espresso poured under smooth, velvety micro-foamed milk with elegant art.</p>
+                                <div class="menu-card-footer">
+                                    <div class="menu-rating">⭐⭐⭐⭐⭐</div>
+                                    <button class="order-btn-sm" title="Order Cappuccino" onclick="quickOrder('Cappuccino')">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Latte -->
+                        <div class="menu-card reveal reveal-scale-up delay-200">
+                            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&q=80&w=600" alt="Latte" class="menu-card-img">
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title">Latte</h4>
+                                    <span class="menu-card-price">Rp27,000</span>
+                                </div>
+                                <p class="menu-card-desc">Perfect balance of strong espresso and hot steamed milk, thin layer of foam.</p>
+                                <div class="menu-card-footer">
+                                    <div class="menu-rating">⭐⭐⭐⭐☆</div>
+                                    <button class="order-btn-sm" title="Order Latte" onclick="quickOrder('Latte')">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Caramel Macchiato -->
+                        <div class="menu-card reveal reveal-scale-up delay-300">
+                            <img src="assets/gallery-2.png" alt="Caramel Macchiato" class="menu-card-img">
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title">Caramel Macchiato</h4>
+                                    <span class="menu-card-price">Rp30,000</span>
+                                </div>
+                                <p class="menu-card-desc">Steamed milk stained with espresso, vanilla syrup, and buttery caramel drizzle.</p>
+                                <div class="menu-card-footer">
+                                    <div class="menu-rating">⭐⭐⭐⭐⭐</div>
+                                    <button class="order-btn-sm" title="Order Caramel Macchiato" onclick="quickOrder('Caramel Macchiato')">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Iced Kopi Senja -->
+                        <div class="menu-card reveal reveal-scale-up delay-400">
+                            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&q=80&w=600" alt="Iced Kopi Senja" class="menu-card-img">
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title">Iced Kopi Senja</h4>
+                                    <span class="menu-card-price">Rp22,000</span>
+                                </div>
+                                <p class="menu-card-desc">Our signature iced coffee with creamy organic milk and Indonesian brown sugar syrup.</p>
+                                <div class="menu-card-footer">
+                                    <div class="menu-rating">⭐⭐⭐⭐⭐</div>
+                                    <button class="order-btn-sm" title="Order Iced Kopi Senja" onclick="quickOrder('Iced Kopi Senja')">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Food Grid -->
+                    <div class="menu-grid" id="food-menu">
+                        <!-- Croissant -->
+                        <div class="menu-card">
+                            <img src="assets/gallery-3.png" alt="Croissant" class="menu-card-img">
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title">Croissant</h4>
+                                    <span class="menu-card-price">Rp18,000</span>
+                                </div>
+                                <p class="menu-card-desc">Flaky, golden-brown French pastry made with pure imported French butter.</p>
+                                <div class="menu-card-footer">
+                                    <div class="menu-rating">⭐⭐⭐⭐⭐</div>
+                                    <button class="order-btn-sm" title="Order Croissant" onclick="quickOrder('Croissant')">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- French Fries -->
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&q=80&w=600" alt="French Fries" class="menu-card-img">
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title">French Fries</h4>
+                                    <span class="menu-card-price">Rp20,000</span>
+                                </div>
+                                <p class="menu-card-desc">Crispy golden potatoes seasoned with sea salt and garlic powder, served with spicy aioli.</p>
+                                <div class="menu-card-footer">
+                                    <div class="menu-rating">⭐⭐⭐⭐☆</div>
+                                    <button class="order-btn-sm" title="Order French Fries" onclick="quickOrder('French Fries')">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Chicken Sandwich -->
+                        <div class="menu-card">
+                            <img src="assets/gallery-5.png" alt="Chicken Sandwich" class="menu-card-img">
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title">Chicken Sandwich</h4>
+                                    <span class="menu-card-price">Rp32,000</span>
+                                </div>
+                                <p class="menu-card-desc">Grilled chicken breast, crisp lettuce, tomato, Swiss cheese, and pesto mayo on toasted sourdough.</p>
+                                <div class="menu-card-footer">
+                                    <div class="menu-rating">⭐⭐⭐⭐⭐</div>
+                                    <button class="order-btn-sm" title="Order Chicken Sandwich" onclick="quickOrder('Chicken Sandwich')">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Spaghetti Carbonara -->
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1612874742237-6526221588e3?auto=format&fit=crop&q=80&w=600" alt="Spaghetti Carbonara" class="menu-card-img">
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title">Spaghetti Carbonara</h4>
+                                    <span class="menu-card-price">Rp38,000</span>
+                                </div>
+                                <p class="menu-card-desc">Creamy egg and parmesan sauce tossed with smoked beef strips and freshly cracked black pepper.</p>
+                                <div class="menu-card-footer">
+                                    <div class="menu-rating">⭐⭐⭐⭐⭐</div>
+                                    <button class="order-btn-sm" title="Order Spaghetti Carbonara" onclick="quickOrder('Spaghetti Carbonara')">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Chocolate Brownie -->
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?auto=format&fit=crop&q=80&w=600" alt="Chocolate Brownie" class="menu-card-img">
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title">Chocolate Brownie</h4>
+                                    <span class="menu-card-price">Rp22,000</span>
+                                </div>
+                                <p class="menu-card-desc">Warm fudge chocolate brownie packed with walnuts, topped with premium vanilla gelato.</p>
+                                <div class="menu-card-footer">
+                                    <div class="menu-rating">⭐⭐⭐⭐⭐</div>
+                                    <button class="order-btn-sm" title="Order Chocolate Brownie" onclick="quickOrder('Chocolate Brownie')">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-cta-container reveal reveal-slide-up">
+                    <a href="#contact" class="btn btn-primary">Order Now & Save Your Table</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             GALLERY SECTION
+             ========================================== -->
+        <section class="gallery section-padding" id="gallery">
+            <div class="container">
+                <div class="section-header reveal reveal-slide-up">
+                    <h2>Gallery of Senja</h2>
+                    <p>A glimpse into our cozy ambiance and visually pleasing culinary creations.</p>
+                </div>
+                
+                <div class="gallery-grid">
+                    <!-- Item 1 -->
+                    <div class="gallery-item reveal reveal-scale-up" data-index="0">
+                        <img src="assets/gallery-1.png" alt="Cappuccino Latte Art" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <!-- SVG Zoom Icon -->
+                            <div class="zoom-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                                </svg>
+                            </div>
+                            <h4>Cappuccino Art</h4>
+                            <span>Drinks Signature</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="gallery-item reveal reveal-scale-up delay-100" data-index="1">
+                        <img src="assets/gallery-2.png" alt="Iced Caramel Macchiato" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <div class="zoom-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                                </svg>
+                            </div>
+                            <h4>Caramel Macchiato</h4>
+                            <span>Drinks Signature</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 3 -->
+                    <div class="gallery-item reveal reveal-scale-up delay-200" data-index="2">
+                        <img src="assets/gallery-3.png" alt="Croissant & Espresso Pair" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <div class="zoom-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                                </svg>
+                            </div>
+                            <h4>Croissant & Coffee</h4>
+                            <span>Sweet Bakery</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 4 -->
+                    <div class="gallery-item reveal reveal-scale-up" data-index="3">
+                        <img src="assets/gallery-4.png" alt="Cozy Cafe Seating Interior" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <div class="zoom-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                                </svg>
+                            </div>
+                            <h4>Cozy Corner</h4>
+                            <span>Cafe Ambiance</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 5 -->
+                    <div class="gallery-item reveal reveal-scale-up delay-100" data-index="4">
+                        <img src="assets/gallery-5.png" alt="Gourmet Chicken Sourdough Sandwich" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <div class="zoom-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                                </svg>
+                            </div>
+                            <h4>Chicken Sandwich</h4>
+                            <span>Gourmet Food</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 6 -->
+                    <div class="gallery-item reveal reveal-scale-up delay-200" data-index="5">
+                        <img src="assets/gallery-6.png" alt="Espresso extraction process closeup" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <div class="zoom-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                                </svg>
+                            </div>
+                            <h4>Crafting Coffee</h4>
+                            <span>Behind The Bar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             LIGHTBOX MODAL FOR GALLERY
+             ========================================== -->
+        <div class="lightbox" id="lightbox">
+            <div class="lightbox-content">
+                <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">&times;</button>
+                <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous image">&#10094;</button>
+                <button class="lightbox-next" id="lightbox-next" aria-label="Next image">&#10095;</button>
+                <img src="" alt="" class="lightbox-img" id="lightbox-img">
+                <div class="lightbox-caption" id="lightbox-caption">Caption Text</div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             CUSTOMER TESTIMONIALS SECTION
+             ========================================== -->
+        <section class="testimonials section-padding" id="testimonials">
+            <div class="container">
+                <div class="section-header reveal reveal-slide-up">
+                    <h2>Warm Stories</h2>
+                    <p>What our beloved customers share about their Kopi Senja experience.</p>
+                </div>
+                
+                <div class="testimonials-slider-container reveal reveal-scale-up">
+                    <button class="slider-btn slider-btn-prev" id="testimonial-prev" aria-label="Previous testimonial">&#10094;</button>
+                    <button class="slider-btn slider-btn-next" id="testimonial-next" aria-label="Next testimonial">&#10095;</button>
+                    
+                    <div class="testimonials-slider" id="testimonials-slider">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                            <blockquote class="testimonial-quote">"The coffee is amazing and the atmosphere is very cozy. It's the perfect escape to watch the sunset."</blockquote>
+                            <cite class="testimonial-author">— Andi, Coffee Enthusiast</cite>
+                        </div>
+                        
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                            <blockquote class="testimonial-quote">"Perfect place for working and hanging out. The Wi-Fi is fast, the food is top tier, and their signature coffee is a must-try."</blockquote>
+                            <cite class="testimonial-author">— Rina, Freelance Designer</cite>
+                        </div>
+                        
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                            <blockquote class="testimonial-quote">"Friendly staff and excellent service. They treat you like family the second you walk through the door. High-grade hospitality."</blockquote>
+                            <cite class="testimonial-author">— Budi, Entrepreneur</cite>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-dots" id="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             CONTACT & RESERVATION SECTION
+             ========================================== -->
+        <section class="contact section-padding" id="contact">
+            <div class="container">
+                <div class="section-header reveal reveal-slide-up">
+                    <h2>Get in Touch</h2>
+                    <p>Have a question or want to secure your sunset spot? Reach out to us below.</p>
+                </div>
+                
+                <div class="contact-wrapper reveal reveal-scale-up">
+                    <!-- Info Block -->
+                    <div class="contact-info-block">
+                        <div>
+                            <h3>Contact Details</h3>
+                            <p class="contact-info-desc">Feel free to contact us directly via phone or email, or drop by during our operating hours.</p>
+                            
+                            <div class="info-items">
+                                <!-- Address -->
+                                <div class="info-item">
+                                    <div class="info-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></circle>
+                                            <circle cx="12" cy="10" r="3"></circle>
+                                        </svg>
+                                    </div>
+                                    <div class="info-text">
+                                        <h4>Location</h4>
+                                        <p>Jl. Senja Raya No. 45, Jakarta Selatan, Indonesia</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- WhatsApp -->
+                                <div class="info-item">
+                                    <div class="info-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="info-text">
+                                        <h4>WhatsApp Number</h4>
+                                        <p>+62 812-3456-7890</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Email -->
+                                <div class="info-item">
+                                    <div class="info-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                            <polyline points="22,6 12,13 2,6"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div class="info-text">
+                                        <h4>Email Support</h4>
+                                        <p>hello@kopisenja.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Form Block -->
+                    <div class="reservation-form-block">
+                        <h3>Book a Table</h3>
+                        
+                        <!-- Success alert -->
+                        <div class="form-success-alert" id="reservation-success-message">
+                            Your table reservation request has been submitted successfully! Redirecting you to WhatsApp to confirm...
+                        </div>
+                        
+                        <form id="reservation-form" novalidate>
+                            <div class="form-group">
+                                <label for="form-name">Full Name</label>
+                                <input type="text" id="form-name" class="form-control" placeholder="John Doe">
+                                <span class="error-message">Please enter your full name.</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-phone">WhatsApp Number (Indonesian format)</label>
+                                <input type="tel" id="form-phone" class="form-control" placeholder="081234567890">
+                                <span class="error-message">Please enter a valid WhatsApp number starting with 08 or 62.</span>
+                            </div>
+                            
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="form-date">Reservation Date</label>
+                                    <input type="date" id="form-date" class="form-control">
+                                    <span class="error-message">Please select a valid future date.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-guests">Number of Guests</label>
+                                    <input type="number" id="form-guests" class="form-control" min="1" max="20" placeholder="2">
+                                    <span class="error-message">Guests must be between 1 and 20.</span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-message">Additional Message</label>
+                                <textarea id="form-message" class="form-control" placeholder="Do you have any dietary preferences, special seating needs, or menu requests?"></textarea>
+                                <span class="error-message">Message is optional, but must be less than 500 characters if filled.</span>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary submit-btn" id="submit-reservation-btn">Submit Reservation</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Kopi<span>Senja</span></h3>
+                    <p>Crafting perfect coffee blends and memorable sunsets. Drop by for a cup, stay for the stories.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com" class="social-icon" target="_blank" aria-label="Kopi Senja Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="https://facebook.com" class="social-icon" target="_blank" aria-label="Kopi Senja Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="https://tiktok.com" class="social-icon" target="_blank" aria-label="Kopi Senja TikTok">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About Us</a>
+                        <a href="#menu">Our Menu</a>
+                        <a href="#gallery">Gallery</a>
+                        <a href="#testimonials">Testimonials</a>
+                        <a href="#contact">Book Table</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Business Hours</h4>
+                    <ul class="footer-hours-list">
+                        <li><span class="day">Monday - Friday</span> <span>10:00 - 22:00</span></li>
+                        <li><span class="day">Saturday</span> <span>10:00 - 23:00</span></li>
+                        <li><span class="day">Sunday</span> <span>10:00 - 22:00</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kopi Senja. All Rights Reserved. Crafted for premium experiences.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         FLOATING ACTIONS
+         ========================================== -->
+    <!-- Floating WhatsApp Contact Button -->
+    <a href="https://wa.me/6281234567890?text=Hi%20Kopi%20Senja!%20I%20would%20like%20to%20inquire%20about%20your%20menu%20or%20make%20a%20reservation." class="floating-whatsapp" id="whatsapp-float-btn" target="_blank" aria-label="Contact Kopi Senja on WhatsApp">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top-btn" aria-label="Scroll to top of the page">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- JavaScript Bundle -->
+    <script src="script.js"></script>
+</body>
+</html>
